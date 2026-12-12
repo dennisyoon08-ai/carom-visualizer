@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Generated files (recreate with: python make_demo_data.py / visualize.py --summary out)
+demo_data/
+out/
+*_frame*.png
+
+# Real CAROM data: large, and licensed CC BY-NC-SA by its authors; keep it out of the repo
+data/
+maps/
+*.npy
+*_data.csv
+*_index.csv
+*.mp4
+*.gif

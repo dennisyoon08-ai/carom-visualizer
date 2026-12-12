@@ -1,0 +1,51 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Viewer: demo data",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/visualize.py",
+      "args": ["demo_data/tracks/S0_0_data.csv"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Viewer: demo data, check map axes",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/visualize.py",
+      "args": ["demo_data/tracks/S0_0_data.csv", "--check-map"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Summary report: demo data",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/visualize.py",
+      "args": ["demo_data/tracks/S0_0_data.csv", "--summary", "out"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Viewer: pick a data file",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/visualize.py",
+      "args": ["${input:dataFile}"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Regenerate demo data",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/make_demo_data.py",
+      "console": "integratedTerminal"
+    }
+  ],
+  "inputs": [
+    {
+      "id": "dataFile",
+      "type": "promptString",
+      "description": "Path to a *_data.npy or *_data.csv file"
+    }
+  ]
+}
